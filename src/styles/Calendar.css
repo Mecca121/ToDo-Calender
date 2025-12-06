@@ -1,0 +1,76 @@
+/* Calendar Container */
+.react-calendar {
+  width: 100%;
+  max-width: 600px;
+  background: #fff;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 10px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navigation (Month/Year header) */
+.react-calendar__navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.react-calendar__navigation button {
+  background: none;
+  border: none;
+  color: #0078d7;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.react-calendar__navigation button:hover {
+  background: #eef3f9;
+}
+
+/* Weekday labels */
+.react-calendar__month-view__weekdays {
+  text-align: center;
+  font-weight: bold;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+/* Day tiles */
+.react-calendar__tile {
+  max-width: 100%;
+  padding: 12px 0;
+  text-align: center;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.react-calendar__tile:hover {
+  background: #f0f7ff;
+  cursor: pointer;
+}
+
+/* Active day */
+.react-calendar__tile--active {
+  background: #0078d7 !important;
+  color: #fff !important;
+  border-radius: 6px;
+}
+
+/* Today highlight */
+.react-calendar__tile--now {
+  background: #e6f0ff;
+  border-radius: 6px;
+}
+
+/* Dot indicator for todos */
+.react-calendar__tile span {
+  display: block;
+  margin-top: 4px;
+  font-size: 18px;
+  color: red;
+}

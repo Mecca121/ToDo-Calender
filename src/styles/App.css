@@ -1,0 +1,90 @@
+/* General App Layout */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 0;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+.container {
+  max-width: 600px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Calendar */
+.react-calendar {
+  border: none;
+  width: 100%;
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.react-calendar__tile--active {
+  background: #0078d7 !important;
+  color: #fff !important;
+  border-radius: 6px;
+}
+
+.react-calendar__tile--now {
+  background: #e6f0ff;
+  border-radius: 6px;
+}
+
+/* Todo Form */
+form {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+form input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+form button {
+  background: #0078d7;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  margin-left: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+form button:hover {
+  background: #005fa3;
+}
+
+/* Todo List */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: #f9fafc;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #eee;
+  font-size: 14px;
+}
+
+ul li:hover {
+  background: #eef3f9;
+}
